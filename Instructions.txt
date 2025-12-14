@@ -1,0 +1,6 @@
+=> For running ai run this command with your file path in the terminal:
+   C:\xampp\htdocs\php_folders\Care-f\patient\ai>npm start
+
+=> For sending emails exchange the dummy emails with real ones for both doctors and patients (emails will be sent for appointment request and when doctor accepts, decline or reschedule an appointment)
+
+=> When a new doctor is added, his/her's availability needs to be set from doctor's dashboard otherwise time slots won't be visible for that doctor.

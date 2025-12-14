@@ -1,0 +1,1 @@
+<?php $conn = mysqli_connect('localhost', 'root', '', 'care_group_project'); ?>
